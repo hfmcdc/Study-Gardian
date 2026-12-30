@@ -20,4 +20,3 @@ Accounts and guest transfer, cloud sync, account deletion, admin dashboard, noti
 - The model has no tablet class. TensorFlow.js is not used.
 - Background tabs slow detection.
 - Eye, head and device accuracy is untested on real hardware.
-"# Study-Gardian" 

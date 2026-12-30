@@ -1,0 +1,9 @@
+:root{color-scheme:dark;font-family:'Segoe UI',system-ui,sans-serif;background:#000;color:#eef}
+main{max-width:640px;margin:auto;padding:1rem}
+section{margin-block:2rem}
+.room{text-align:center;border:1px solid #a855f7;box-shadow:0 0 32px #a855f766;border-radius:24px;padding:1.5rem}
+.time{font-size:clamp(3rem,14vw,6rem);margin:0;color:#22d3ee;font-variant-numeric:tabular-nums}
+button{margin:.4rem;padding:.7rem 1.2rem;border-radius:99px;border:1px solid #3b82f6;background:#10103a;color:inherit;cursor:pointer}
+input{width:5rem}
+video{position:fixed;right:12px;bottom:12px;width:140px;border:2px solid #22d3ee;border-radius:12px}
+progress{display:block;width:100%;accent-color:#a855f7}
